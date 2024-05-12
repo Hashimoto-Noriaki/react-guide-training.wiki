@@ -1,3 +1,5 @@
+# アプリ起動時のエラー
+Viteの設定ファイル（vite.config.js）が見つからないために発生。
 ```
 hashimotonoriaki@MacBook-Pro-3 start % npm start
 
@@ -17,3 +19,10 @@ Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'vite' imported from /Users/ha
     at ModuleWrap.<anonymous> (node:internal/modules/esm/module_job:76:40)
     at link (node:internal/modules/esm/module_job:75:36)
 ```
+
+# 解決コマンド
+
+```
+ npm install vite --save-dev
+```
+
